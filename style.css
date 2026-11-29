@@ -1,3 +1,45 @@
+
 body{
     background-image: url('elemnts/Kurdish\ Sunset\ Music\ Heritage\ Banner.png');
+}
+#welcomeText{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(5, 74, 2);
+    color: aliceblue;
+    width: 500px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+h3{
+     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+    margin: auto;
+    background-color: rgb(248, 206, 151);
+    width:auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.buttensOnMain{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-color: rgb(95, 73, 47);
+    border-width: 4px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100px;
+    height:50px;
+    border-radius: 12px;
+    border-style: solid;
+    font-size: large;
+    text-decoration: dashed;
+    cursor:default;
+    
+    
+}
+/*this will make the button change color when cliked*/
+.buttensOnMain:hover {
+  background-color: rgb(95, 73, 47);
+  transform: translateY(-2px);
+}
+.buttonDiv{
+    width:max-content;
 }
