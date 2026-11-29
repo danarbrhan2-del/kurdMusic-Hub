@@ -31,7 +31,7 @@ h3{
     border-style: solid;
     font-size: large;
     text-decoration: dashed;
-    cursor:default;
+    cursor:pointer;
     
     
 }
@@ -42,4 +42,17 @@ h3{
 }
 .buttonDiv{
     width:max-content;
+}
+
+/*code for singers page*/
+.h2ForSingers{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color:burlywood;
+    color: rgb(0, 0, 0);
+    width: max-content;
+}
+.pForSingers{
+    background-color: rgb(245, 177, 158);
+    width: 700px;
+    height:200px;
 }
