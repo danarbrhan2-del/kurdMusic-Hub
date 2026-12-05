@@ -1,6 +1,9 @@
 
 body{
-    background-image: url('elemnts/Kurdish\ Sunset\ Music\ Heritage\ Banner.png');
+    background-image: url('elemnts/backgrond.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-size:cover ;
 }
 #welcomeText{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
