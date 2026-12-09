@@ -7,7 +7,7 @@ body{
 }
 #welcomeText{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-color: rgb(5, 74, 2);
+    background-color: rgb(96, 213, 102);
     color: aliceblue;
     width: 500px;
     margin: auto;
@@ -47,6 +47,11 @@ h3{
     width:max-content;
 }
 
+
+
+
+
+
 /*code for singers page*/
 .h2ForSingers{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -56,13 +61,11 @@ h3{
 }
 .imgSingers{
     float: right;
-    width: 22%;
-    
-    overflow-y: hidden;
+    width: auto;
     max-height: 200px;
     }
 .pForSingers{
-    
+    position: relative;
     background-color: rgb(245, 177, 158);
     width:700px;
     height:200px;
@@ -76,15 +79,19 @@ h3{
     padding: 20px;
     width: 65%;
     height: fit-content;
-    float: inline-start;
-
+    position: static;
 }
 .imgSingerOnSongsP{
     padding: 20px;
     margin: 10px;
-    float: inline-start;
     width:25%;
     height: 355px;
     background-color: rgb(42, 165, 58);
+
+}
+
+.playingMusic{
+    position: fixed;
+    bottom: 0;
 
 }
