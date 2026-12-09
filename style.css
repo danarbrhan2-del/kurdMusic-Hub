@@ -1,6 +1,6 @@
 
 body{
-    background-image: url('elemnts/backgrond.jpg');
+    background-image: url('elemnts/backgrondMain.jpg');
     background-position: center;
     background-attachment: fixed;
     background-size:cover ;
@@ -69,29 +69,4 @@ h3{
     background-color: rgb(245, 177, 158);
     width:700px;
     height:200px;
-}
-
-
-/*style for songs pajes */
-.songsList{
-    background-color: rgb(255, 0, 225);
-    margin: 10px;
-    padding: 20px;
-    width: 65%;
-    height: fit-content;
-    position: static;
-}
-.imgSingerOnSongsP{
-    padding: 20px;
-    margin: 10px;
-    width:25%;
-    height: 355px;
-    background-color: rgb(42, 165, 58);
-
-}
-
-.playingMusic{
-    position: fixed;
-    bottom: 0;
-
 }
