@@ -1,0 +1,19 @@
+body{
+    display:block;
+    background: #0F172A;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: normal;
+    text-align: right;
+    margin-top: 5px;
+}
+button{
+    margin-top: 15px;
+    width: 150px;
+    background: #F59E42;
+    color: #0F172A
+    text-decoration none;
+} 
+img{
+    margin-top: 40px;
+}
