@@ -43,6 +43,10 @@ h3{
   background-color: rgb(95, 73, 47);
   transform: translateY(-2px);
 }
+.buttosOnMain:active {
+ font-size:1.1em;
+ color: rgb(255, 255, 255);
+}
 .buttonDiv{
     width:max-content;
 }
