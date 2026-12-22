@@ -46,7 +46,10 @@ h3{
 .buttonesContaener:hover ul{
     display: block;
 }
-
+.buttonesContaener{
+    width: max-content;
+    height: max-content;
+}
 /*this will make the button change color when cliked*/
 .buttensOnMain:hover {
   background-color: rgb(95, 73, 47);
