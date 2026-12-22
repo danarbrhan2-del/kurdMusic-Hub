@@ -38,9 +38,12 @@ body{
 }
 
 .thePlaingSong {
+
+    position: fixed;
+    left: 2%;
+    bottom: 2%;
+    width: 95%;
+    height: 50px;
     background-color: blue;
-    grid-column: span 12 / span 12;
-    grid-column-start: 12;
-    grid-row-start: 12;
 }
 
