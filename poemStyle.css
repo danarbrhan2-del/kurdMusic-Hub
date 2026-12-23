@@ -1,11 +1,15 @@
 body{
+    /*
     background-image: url('image/backgrondMain.jpg');
     background-position: center;
     background-attachment: fixed;
     background-size:cover ;
-    color: #000000;
+    */
+    display:block;
+    background: #0F172A;
+    color: #FFFFFF;
     font-size: 15px;
-    font-weight: bold;
+    font-weight: normal;
     text-align: right;
     margin-top: 5px;
 }
@@ -23,8 +27,8 @@ img{
 }
 /*Code For Poets page*/
 .backButton{
-    position:fixed;
-    left: 25px;
+    position:absolute;
+    left: 1px;
     top: 1px;
 }
 .paragraphBackground{
@@ -72,4 +76,15 @@ img{
     border-radius: 999px;
     text-decoration: none;
     font-weight: 1000;
+}
+.paragraphBackground{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #F5EBDD;
+    color: rgb(0, 0, 0);
+    width:max-content;
+    padding: 0px;
+}
+.paragraphSize{
+    width:auto;
+    font-size:larger;
 }
