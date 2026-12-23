@@ -1,6 +1,6 @@
 
 body{
-    background-image: url('elemnts\\general\\backgrondMain.jpg');
+    background-image: url('image/backgrondMain.jpg');
     background-position: center;
     background-attachment: fixed;
     background-size:cover ;
@@ -35,8 +35,6 @@ h3{
     font-size: large;
     text-decoration: dashed;
     cursor:pointer;
-    
-    
 }
 /*this makes the list that gose down when hovarning over it*/
 
@@ -79,8 +77,63 @@ h3{
     width:700px;
     height:200px;
 }
+
+
+
+/*Code For Poets page*/
 .backButton{
-    position: absolute;
-    top: 5px;
-    left: 15px;
+    position:absolute;
+    left: 20px;
+    top: 21px;
+    z-index: 1000;
+}
+.paragraphBackground{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #F5EBDD;
+    color: rgb(0, 0, 0);
+    width:max-content;
+    padding: 0px;
+}
+.paragraphSize{
+    width:fit-content;
+    size: 500px;
+}
+
+.imgPoets{
+    float: right;
+    width: auto;
+    max-height: 200px;
+    position:relative;
+    margin-bottom: 10px;
+}
+
+.poets {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.poet-card {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.imgPoets {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  margin-top: 30px;
+}
+.poetsbutton{
+    background: rgba(1, 23, 42, 0.75);
+    color: #FFFFFF;
+    padding: 6px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 1000;
 }
