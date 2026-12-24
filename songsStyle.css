@@ -59,7 +59,10 @@ body{
 .songName{
     background-color: red;
     width:60%;
-    padding: 10px;
+    padding-left:10px;
 
 }
 /*here so i can make the size of the text in songs name as much as the song size*/
+.songNameText{
+   height:38px;
+}
