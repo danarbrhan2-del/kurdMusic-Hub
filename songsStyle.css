@@ -38,29 +38,36 @@ body{
 
 }
 .singerImge img{
-
-    position: left 25%;
     width:auto;
     max-height:250px;
    
 }
-
-
-
 .butten {
-    
     grid-column: span 2 / span 2;
     grid-column-start: 11;
     grid-row-start: 7;
 }
+.butten a{
+    text-decoration: none;
+    color: white;
+    background-color: #303230;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
 
 .thePlaingSong {
-
     position: fixed;
     left: 2%;
     bottom: 2%;
     width: 95%;
     height: 50px;
+    background-color: rgb(174, 123, 41);
+}
+.thePlaingSong h2{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    text-align: center;
+    
     
 }
 
